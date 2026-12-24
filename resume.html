@@ -1,0 +1,206 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Portfolio | Resume</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- jQuery -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <header>
+        <nav class="navbar">
+            <h2 class="logo">My Portfolio</h2>
+
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="resume.html" class="active">Resume</a></li>
+                <li><a href="biodata.html">Bio-data</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Resume Content -->
+    <main class="resume-container">
+
+        <!-- Resume Heading -->
+        <div class="resume-title">
+            <h1>My Resume</h1>
+            <p>A brief overview of my education, skills and achievements.</p>
+        </div>
+
+        <!-- Personal Information -->
+        <section class="resume-section">
+            <h2>Personal Information</h2>
+
+            <div class="personal-details">
+                <p><strong>Name:</strong> Disha S Poojary</p>
+                <p><strong>Email:</strong>dishapoojary.dp01@gmail.com</p>
+                <p><strong>Phone:</strong> 8147238690</p>
+                <p><strong>Location:</strong>Katapady,Udupi</p>
+            </div>
+        </section>
+
+        <!-- Career Objective -->
+        <section class="resume-section">
+            <h2>Career Objective</h2>
+
+            <p class="section-description">
+                To obtain an opportunity where I can apply my technical
+                knowledge, improve my programming skills and contribute
+                to the growth of an organization. I am eager to learn
+                new technologies and develop my professional skills.
+            </p>
+        </section>
+
+        <!-- Educational Qualifications -->
+        <section class="resume-section">
+            <h2>Educational Qualifications</h2>
+
+            <div class="education-list">
+
+                <div class="education-card">
+                    <div class="education-header">
+                        <h3>Engineering</h3>
+                        <span>2024 – Present</span>
+                        
+                    </div>
+
+                    <p>
+                        Shri Madhwa Vadiraja Institution of Technology
+                        and Management
+                    </p>
+                </div>
+
+                <div class="education-card">
+                    <div class="education-header">
+                        <h3>12th / PUC</h3>
+                        <span>2022 – 2024</span>
+                    </div>
+
+                    <p>
+                        Poornaprajna Pre-University College, Udupi
+                    </p>
+
+                    <strong>90%</strong>
+                </div>
+
+                <div class="education-card">
+                    <div class="education-header">
+                        <h3>10th / SSLC</h3>
+                        <span>2022</span>
+                    </div>
+
+                    <p>
+                        SVS English Medium High School, Katapady
+                    </p>
+
+                    <strong>98.24%</strong>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Technical Skills -->
+        <section class="resume-section">
+            <h2>Technical Skills</h2>
+
+            <div class="skills-list">
+                <span>Python</span>
+                <span>Java</span>
+                <span>C</span>
+                <span>C++</span>
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>SQL</span>
+            </div>
+        </section>
+
+        <!-- Projects -->
+        <section class="resume-section">
+            <h2>Projects</h2>
+
+            <div class="project-card">
+                <h3>1. Personal Portfolio Website</h3>
+
+                <p>
+                    Developed a personal portfolio website using HTML,
+                    CSS, JavaScript and jQuery to showcase personal
+                    details, education and skills.
+                </p>
+            </div>
+
+            <div class="project-card">
+                <h3>2. Internship Recommendation and Skill-Gap Analysis</h3>
+
+                <p>
+                    An AI/ML-powered system that provides the top 5
+                    personalized internship recommendations based on
+                    students' resumes and skills, identifies skill gaps,
+                    and predicts suitable career roles.
+                </p>
+            </div>
+
+            <div class="project-card">
+                <h3>3. AI-Powered Real-Time Meeting Summarizer</h3>
+
+                <p>
+                    Developed a system that summarizes real-time meeting
+                    discussions into concise key highlights.
+                </p>
+            </div>
+        </section>
+
+        <!-- Certifications -->
+        <section class="resume-section">
+            <h2>Certifications</h2>
+
+            <ul class="resume-list">
+                <li>Product Development</li>
+                <li>Getting Started with Cisco Packet Tracer</li>
+                <li>Multi-Agent AI by DeepLearning.AI and CrewAI</li>
+            </ul>
+        </section>
+
+        <!-- Declaration -->
+        <section class="resume-section">
+            <h2>Declaration</h2>
+
+            <p class="section-description">
+                I hereby declare that the information provided above
+                is true and correct to the best of my knowledge.
+            </p>
+
+            <div class="declaration-details">
+                <p><strong>Place:</strong> Katapady</p>
+                <p><strong>Date:</strong> <span id="resume-date"></span></p>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 My Portfolio. All Rights Reserved.</p>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+
+    <!-- Automatically Display Current Date -->
+    <script>
+        document.getElementById("resume-date").textContent =
+            new Date().toLocaleDateString("en-IN");
+    </script>
+
+</body>
+</html>
+```
